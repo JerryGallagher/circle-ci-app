@@ -1,6 +1,6 @@
 version: 2.1
 
-Jobs: 
+jobs: 
   build:
     docker:
       - image: cimg/node:14.10.1
